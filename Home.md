@@ -12,7 +12,7 @@ Jun Wei's blog.
 1. [两个有序数组合并为一个有序数组](https://github.com/hellowj/blog/issues/12)
 1. [二叉查找树(Binary Search Tree)](https://github.com/hellowj/blog/issues/13)
 
-### 概率论
+### 概率统计
 1. [有趣的三扇门问题（Monty Hall Problem）](https://github.com/hellowj/blog/issues/1)
 1. [联合概率与边缘概率](https://github.com/hellowj/blog/issues/2)
 1. [概率是一种面积](https://github.com/hellowj/blog/issues/4)
