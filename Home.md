@@ -11,6 +11,7 @@ Jun Wei's blog.
 1. [最大连续子数组和](https://github.com/hellowj/blog/issues/11)
 1. [两个有序数组合并为一个有序数组](https://github.com/hellowj/blog/issues/12)
 1. [二叉查找树(Binary Search Tree)](https://github.com/hellowj/blog/issues/13)
+1. [[ 转帖 ]广度/宽度优先搜索(BFS)](https://github.com/hellowj/blog/issues/21)
 1. [[ 转帖 ]【坐在马桶上看算法】算法1：最快最简单的排序——桶排序](https://github.com/hellowj/blog/issues/18)
 1. [[ 转帖 ]【坐在马桶上看算法】算法6：只有五行的Floyd最短路算法](https://github.com/hellowj/blog/issues/19)
 1. [[ 转帖 ]【坐在马桶上看算法】算法7：Dijkstra最短路算法](https://github.com/hellowj/blog/issues/20)
